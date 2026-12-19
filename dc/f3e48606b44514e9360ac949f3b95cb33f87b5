@@ -1,0 +1,27 @@
+optimizer_test.go
+  s_41bca66f0aaed3::t_ea0bcd2f6f8dc5 402-404
+optimizer.go
+  s_41bca66f0aaed3::t_3cebcbb1a91911 355
+parser_test.go
+  s_41bca66f0aaed3::t_ea0bcd2f6f8dc5 661-662
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dcf3e48606b44514e9360ac949f3b95cb33f87b5",
+  "prompts": {},
+  "sessions": {
+    "s_41bca66f0aaed3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282e6-be85-72f0-a889-e16ef9201e46",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "morganxf <xufeibuaa@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3cebcbb1a91911": 142,
+    "t_ea0bcd2f6f8dc5": 142
+  }
+}
