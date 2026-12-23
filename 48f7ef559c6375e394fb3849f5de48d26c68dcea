@@ -1,0 +1,23 @@
+optimizer.go
+  s_b1caf148c5fc6e::t_ef50e3226c22d9 419
+optimizer_test.go
+  s_b1caf148c5fc6e::t_a10202209ca7ba 414-416
+parser_test.go
+  s_b1caf148c5fc6e::t_d95e229589f6d0 665-666
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "48f7ef559c6375e394fb3849f5de48d26c68dcea",
+  "prompts": {},
+  "sessions": {
+    "s_b1caf148c5fc6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c8c-2adc-7213-9af2-d79767a535c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mianzhuo <mianzhuo.xf@antgroup.com>"
+    }
+  }
+}
