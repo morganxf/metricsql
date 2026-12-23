@@ -414,4 +414,8 @@ func TestOptimize(t *testing.T) {
 
 	// Keep each __ceresdb_field__ filter on its own side of the binary operation.
 	f(`table{__ceresdb_field__="cpu_util",app="a"} / mini{__ceresdb_field__="mem_util",app="a"}`, `table{__ceresdb_field__="cpu_util",app="a"} / mini{__ceresdb_field__="mem_util",app="a"}`)
+	f(`label_set(foo{__ceresdb_field__="cpu"}, "__ceresdb_field__", "cpu", "app", "a") / bar{__ceresdb_field__="mem"}`,
+		`label_set(foo{__ceresdb_field__="cpu"}, "__ceresdb_field__", "cpu", "app", "a") / bar{__ceresdb_field__="mem",app="a"}`)
+	f(`foo{__ceresdb_field__="cpu"} / label_set(bar{__ceresdb_field__="mem"}, "__ceresdb_field__", "mem")`,
+		`foo{__ceresdb_field__="cpu"} / label_set(bar{__ceresdb_field__="mem"}, "__ceresdb_field__", "mem")`)
 }

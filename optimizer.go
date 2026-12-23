@@ -295,7 +295,7 @@ func getCommonLabelFiltersForLabelSet(args []Expr) []LabelFilter {
 			return nil
 		}
 
-		if seLabelName.S == "__name__" {
+		if seLabelName.S == "__name__" || seLabelName.S == "__ceresdb_field__" {
 			continue
 		}
 
